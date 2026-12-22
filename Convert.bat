@@ -1,3 +1,3 @@
-ConvertImageToBin.bat 3eMistyRuinsBeneaththeSunlit
-ConvertImageToBin.bat 3fElvenSwordattheCaveCrossr
-ConvertImageToBin.bat 40MysticalCavernSpiralStairca
+call ConvertImageToBin.bat 3eMistyRuinsBeneaththeSunlit
+call ConvertImageToBin.bat 3fElvenSwordattheCaveCrossr
+call ConvertImageToBin.bat 40MysticalCavernSpiralStairca
